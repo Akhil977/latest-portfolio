@@ -1,0 +1,251 @@
+{
+    "personalInfo": {
+        "name": "Akhil Philip",
+        "tagline": "Full Stack Developer | AI Automation Specialist | Social Impact Innovator",
+        "location": "Kochi, Kerala",
+        "phone": "+91 97784 72498",
+        "email": "akhilphilippv2003@gmail.com",
+        "linkedin": "https://linkedin.com/in/akhil-philip",
+        "github": "https://github.com/Akhil977"
+    },
+    "summary": "A relentless **Self-Learner** and **Social Impact Innovator**. My journey is defined by a security-first mindset and a passion for community service through active NGO involvement. I don't just write code; I build tools that empower people and solve real-world problems.",
+    "techStack": [
+        {
+            "name": "Next.js",
+            "category": "frontend"
+        },
+        {
+            "name": "React",
+            "category": "frontend"
+        },
+        {
+            "name": "Redux Toolkit",
+            "category": "frontend"
+        },
+        {
+            "name": "Tailwind CSS",
+            "category": "frontend"
+        },
+        {
+            "name": "TypeScript",
+            "category": "frontend"
+        },
+        {
+            "name": "Node.js",
+            "category": "backend"
+        },
+        {
+            "name": "PostgreSQL",
+            "category": "backend"
+        },
+        {
+            "name": "Express.js",
+            "category": "backend"
+        },
+        {
+            "name": "Docker",
+            "category": "backend"
+        },
+        {
+            "name": "AWS",
+            "category": "devops"
+        },
+        {
+            "name": "n8n",
+            "category": "ai"
+        },
+        {
+            "name": "RAG Systems",
+            "category": "ai"
+        },
+        {
+            "name": "Vector DB",
+            "category": "ai"
+        }
+    ],
+    "projects": [
+        {
+            "id": 1,
+            "title": "Rebuild Earth",
+            "tagline": "Gamifying Waste Management",
+            "description": "Developed the main organization website featuring a custom-built Blog System and an interactive Timeline Component to showcase environmental impact milestones. Currently live and piloting in colleges.",
+            "tech": [
+                "Next.js",
+                "PostgreSQL",
+                "Redux Toolkit",
+                "SSR"
+            ],
+            "highlights": [
+                "Implemented Next.js Server-Side Rendering (SSR) for top-tier SEO performance",
+                "Integrated PostgreSQL for robust data management",
+                "Custom Blog System and interactive Timeline",
+                "Successfully piloting across multiple college campuses"
+            ],
+            "category": "ngo",
+            "link": "https://rebuildearthgreeny.in",
+            "image": "/projects/rebuild-earth.jpg",
+            "featured": true
+        },
+        {
+            "id": 2,
+            "title": "Maple Blinds E-commerce",
+            "tagline": "SEO-First Next.js Storefront",
+            "description": "A high-performance e-commerce platform for custom window blinds, engineered for the Canadian market. Built with Next.js to achieve superior SEO rankings and lightning-fast page loads.",
+            "tech": [
+                "Next.js",
+                "Advanced SEO",
+                "Tailwind CSS",
+                "Review Schema"
+            ],
+            "highlights": [
+                "Achieved Lighthouse 100 Performance Score",
+                "Dynamic Sitemap & Schema Implementation",
+                "Custom Product Configurator for Blinds",
+                "Serving the Canadian market"
+            ],
+            "category": "ecommerce",
+            "image": "/projects/blind-assist.jpg",
+            "featured": true
+        },
+        {
+            "id": 3,
+            "title": "Green Leaf Rewards",
+            "tagline": "India's First Waste-to-Profit System",
+            "description": "Designed India's first waste management profit system, enabling users to redeem points for eco-actions with real-time balance updates.",
+            "tech": [
+                "Next.js",
+                "Redux",
+                "PostgreSQL",
+                "Complex Transactions"
+            ],
+            "highlights": [
+                "High-performance state management using Redux Toolkit",
+                "Real-time balance updates across user dashboard",
+                "Comprehensive Admin Dashboard for analytics",
+                "Row Level Security for data protection"
+            ],
+            "category": "sustainability",
+            "image": "/projects/green-leaf.jpg",
+            "featured": true
+        },
+        {
+            "id": 4,
+            "title": "AI Fashion Companion",
+            "tagline": "Autonomous Customer Support Agent",
+            "description": "Architected an autonomous AI agent for a fashion brand using complex n8n workflows and Vector Stores for context-aware fashion advice.",
+            "tech": [
+                "n8n",
+                "RAG",
+                "Vector DB",
+                "LLM Integration"
+            ],
+            "highlights": [
+                "Retrieval-Augmented Generation (RAG) system",
+                "Context-aware, highly accurate fashion advice",
+                "Automated customer support interactions",
+                "Significantly reduced manual response time"
+            ],
+            "category": "ai",
+            "image": "/projects/ai-fashion.jpg",
+            "featured": true
+        },
+        {
+            "id": 5,
+            "title": "MobClinic Digital Store",
+            "tagline": "Empowering Remote Businesses",
+            "description": "A robust digital platform enabling small shop owners in remote areas to take their business online. Features comprehensive service booking, real-time repair tracking, and inventory management.",
+            "tech": [
+                "MERN Stack",
+                "AWS EC2",
+                "Razorpay"
+            ],
+            "highlights": [
+                "Empowers remote shop owners to sell digital goods",
+                "Real-time mobile service booking & tracking",
+                "Inventory management for small businesses",
+                "Optimized for low-bandwidth environments"
+            ],
+            "category": "ecommerce",
+            "image": "/projects/mobclinic.jpg",
+            "featured": true
+        },
+        {
+            "id": 6,
+            "title": "Backend Architecture Service",
+            "tagline": "Clean Architecture & SOLID Principles",
+            "description": "Architected a robust backend system strictly adhering to Clean Architecture and SOLID principles with high testability.",
+            "tech": [
+                "Node.js",
+                "TypeScript",
+                "SOLID",
+                "Clean Architecture"
+            ],
+            "highlights": [
+                "Decoupled business logic for high testability",
+                "Dependency Injection for flexible database providers",
+                "Repository pattern implementation",
+                "Maintainable and scalable architecture"
+            ],
+            "category": "backend",
+            "image": "/projects/backend-arch.jpg",
+            "featured": false
+        }
+    ],
+    "experience": [
+        {
+            "id": 1,
+            "title": "Full Stack Developer (Lead)",
+            "organization": "Rebuild Earth (NGO)",
+            "location": "Kochi, Kerala",
+            "period": "Aug 2024 - Present",
+            "description": "Acting as the lead developer, driving the end-to-end development lifecycle of the NGO's digital platform.",
+            "achievements": [
+                "Leading technical execution across multiple college campuses",
+                "Collaborating with stakeholders to translate mission goals into features",
+                "Managed successful pilot program with zero downtime",
+                "Handling real-time data flow for critical events"
+            ]
+        },
+        {
+            "id": 2,
+            "title": "MERN Stack Developer Intern",
+            "organization": "Brototype",
+            "location": "Kochi, Kerala",
+            "period": "Oct 2024 - Present",
+            "description": "Intensive internship with daily code reviews and mentorship from experienced developers.",
+            "achievements": [
+                "Daily code reviews and mentorship",
+                "Agile methodologies and stand-ups",
+                "Building production-ready projects",
+                "Strict clean coding standards"
+            ]
+        },
+        {
+            "id": 3,
+            "title": "Cyber Security Intern",
+            "organization": "Tech by Heart",
+            "location": "Kochi, Kerala",
+            "period": "Apr 2023 - Oct 2023",
+            "description": "Implemented security monitoring protocols and access control systems.",
+            "achievements": [
+                "Reduced unauthorized access attempts by 25%",
+                "Security monitoring protocols",
+                "Security-first development mindset"
+            ]
+        }
+    ],
+    "education": [
+        {
+            "degree": "Full Stack Development Bootcamp",
+            "institution": "Brototype",
+            "location": "Kochi, Kerala",
+            "period": "Present"
+        },
+        {
+            "degree": "Bachelor of Computer Applications (BCA)",
+            "institution": "Bharata Mata College",
+            "location": "Aluva, Kerala",
+            "period": "2021 - 2024"
+        }
+    ]
+}
